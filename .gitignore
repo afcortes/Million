@@ -1,0 +1,47 @@
+# Node.js (Frontend)
+node_modules/
+.next/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# VS Code
+.vscode/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+out/
+dist/
+
+# TypeScript
+*.tsbuildinfo
+
+# .NET (Backend)
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# MongoDB backups
+*.json
+!DB.Owners.json
+!DB.Properties.json
+!DB.PropertyImages.json
+!DB.PropertyTraces.json
+
+# Specific files to include
+!Frontend/properties/package.json
+!Frontend/properties/tsconfig.json
+!Backend/Properties/appsettings.json

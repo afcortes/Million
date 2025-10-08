@@ -1,0 +1,160 @@
+[{
+  "_id": {
+    "$oid": "68e49ae3da15b44c8526ce82"
+  },
+  "IdProperty": {
+    "$oid": "68e49ae3da15b44c8526ce81"
+  },
+  "Url": "https://cdn.houseplansservices.com/product/9n7b3tgqhkp36ta4gfpukv811s/w800x533.jpg?v=2",
+  "Enabled": true,
+  "CreatedAt": {
+    "$date": "2025-10-07T04:45:23.491Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:45:23.491Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49b8cda15b44c8526ce86"
+  },
+  "IdProperty": {
+    "$oid": "68e49b8cda15b44c8526ce85"
+  },
+  "Url": "https://cdn.listingphotos.sierrastatic.com/pics2x/v1752791204/10/10_25565355_01.jpg",
+  "Enabled": true,
+  "CreatedAt": {
+    "$date": "2025-10-07T04:48:12.954Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:48:12.954Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49c2bda15b44c8526ce8a"
+  },
+  "IdProperty": {
+    "$oid": "68e49c2bda15b44c8526ce89"
+  },
+  "Url": "https://www.imtilak.net/crop/798/469/posts/fe08852eeadb1d1458d97981e6aea56cQsS616.webp",
+  "Enabled": true,
+  "CreatedAt": {
+    "$date": "2025-10-07T04:50:51.512Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:50:51.512Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49cb0da15b44c8526ce8e"
+  },
+  "IdProperty": {
+    "$oid": "68e49cb0da15b44c8526ce8d"
+  },
+  "Url": "https://town-n-country-living.com/wp-content/uploads/2024/10/ranch-home-exterior-2.jpg",
+  "Enabled": true,
+  "CreatedAt": {
+    "$date": "2025-10-07T04:53:04.250Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:53:04.250Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49d70da15b44c8526ce92"
+  },
+  "IdProperty": {
+    "$oid": "68e49d70da15b44c8526ce91"
+  },
+  "Url": "https://images.sonder.com/image/private/s--jnTnylK2--/q_auto,c_fill,f_auto,q_auto:eco,w_1280/v1/s3assets/unit_images/images/000/757/322/original/1kal4keC.jpg",
+  "Enabled": true,
+  "CreatedAt": {
+    "$date": "2025-10-07T04:56:16.869Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:56:16.869Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49e55da15b44c8526ce96"
+  },
+  "IdProperty": {
+    "$oid": "68e49e55da15b44c8526ce95"
+  },
+  "Url": "https://manage.isleblue.co/uploads/villas/images/3005/turks-and-caicos-villa-positano-2015-header_medium.jpg",
+  "Enabled": true,
+  "CreatedAt": {
+    "$date": "2025-10-07T05:00:05.819Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:00:05.819Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49eb9da15b44c8526ce9a"
+  },
+  "IdProperty": {
+    "$oid": "68e49eb9da15b44c8526ce99"
+  },
+  "Url": "https://images.squarespace-cdn.com/content/v1/5a42da34a8b2b0d5d604633e/1514738959801-JWSB6IZVIFTL15UW4MMT/larryrhett+-+3.jpg?format=1500w",
+  "Enabled": true,
+  "CreatedAt": {
+    "$date": "2025-10-07T05:01:45.025Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:01:45.025Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e4a026da15b44c8526ce9e"
+  },
+  "IdProperty": {
+    "$oid": "68e4a026da15b44c8526ce9d"
+  },
+  "Url": "https://images.trvl-media.com/lodging/95000000/94350000/94344300/94344262/688a914b.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
+  "Enabled": true,
+  "CreatedAt": {
+    "$date": "2025-10-07T05:07:50.374Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:07:50.374Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e4a0dcda15b44c8526cea2"
+  },
+  "IdProperty": {
+    "$oid": "68e4a0dcda15b44c8526cea1"
+  },
+  "Url": "https://www.beststudenthalls.com/media/blog/banner/luxury-classic-modern-bedroom-suite-hotel.webp",
+  "Enabled": true,
+  "CreatedAt": {
+    "$date": "2025-10-07T05:10:52.417Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:10:52.417Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e4a150da15b44c8526cea6"
+  },
+  "IdProperty": {
+    "$oid": "68e4a150da15b44c8526cea5"
+  },
+  "Url": "https://designbuild.villas/wp-content/uploads/2024/10/67649-1.jpg",
+  "Enabled": true,
+  "CreatedAt": {
+    "$date": "2025-10-07T05:12:48.605Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:12:48.605Z"
+  }
+}]

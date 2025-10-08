@@ -1,0 +1,150 @@
+[{
+  "_id": {
+    "$oid": "68e49ae3da15b44c8526ce80"
+  },
+  "Name": "Luis Martínez",
+  "Address": "456 Elm St, Denver, CO 80205",
+  "Photo": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?fm=jpg&q=60&w=3000",
+  "Birthday": "1990-03-15T00:00:00",
+  "CreatedAt": {
+    "$date": "2025-10-07T04:45:23.491Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:45:23.491Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49b8cda15b44c8526ce84"
+  },
+  "Name": "Laura Gómez",
+  "Address": "Av. 7 #100-33, Cali",
+  "Photo": "https://images.unsplash.com/photo-1607746882042-944635dfe10e?fm=jpg&q=60&w=3000",
+  "Birthday": "1975-09-12T00:00:00",
+  "CreatedAt": {
+    "$date": "2025-10-07T04:48:12.954Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:48:12.954Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49c2bda15b44c8526ce88"
+  },
+  "Name": "Andrés Torres",
+  "Address": "Miami Beach, FL 33139",
+  "Photo": "https://images.unsplash.com/photo-1552058544-f2b08422138a?fm=jpg&q=60&w=3000",
+  "Birthday": "1987-01-08T00:00:00",
+  "CreatedAt": {
+    "$date": "2025-10-07T04:50:51.512Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:50:51.512Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49cb0da15b44c8526ce8c"
+  },
+  "Name": "Martin Ruiz",
+  "Address": "Rionegro, Antioquia",
+  "Photo": "https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?fm=jpg&q=60&w=3000",
+  "Birthday": "1982-07-19T00:00:00",
+  "CreatedAt": {
+    "$date": "2025-10-07T04:53:04.250Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:53:04.250Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49d70da15b44c8526ce90"
+  },
+  "Name": "Santiago Pérez",
+  "Address": "Laureles, Medellín",
+  "Photo": "https://images.unsplash.com/photo-1595152772835-219674b2a8a6?fm=jpg&q=60&w=3000",
+  "Birthday": "1993-10-10T00:00:00",
+  "CreatedAt": {
+    "$date": "2025-10-07T04:56:16.869Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:56:16.869Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49e55da15b44c8526ce94"
+  },
+  "Name": "Rafael Franco",
+  "Address": "Barranquilla, Atlántico",
+  "Photo": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cGVyc29uYXxlbnwwfHwwfHx8MA%3D%3D",
+  "Birthday": "1989-12-25T00:00:00",
+  "CreatedAt": {
+    "$date": "2025-10-07T05:00:05.819Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:00:05.819Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49eb9da15b44c8526ce98"
+  },
+  "Name": "Valentina Álvarez",
+  "Address": "Envigado, Antioquia",
+  "Photo": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?fm=jpg&q=60&w=3000",
+  "Birthday": "1994-06-11T00:00:00",
+  "CreatedAt": {
+    "$date": "2025-10-07T05:01:45.025Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:01:45.025Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e4a026da15b44c8526ce9c"
+  },
+  "Name": "Natalia Ríos",
+  "Address": "El Poblado, Medellín",
+  "Photo": "https://images.unsplash.com/photo-1520813792240-56fc4a3765a7?fm=jpg&q=60&w=3000",
+  "Birthday": "1986-04-30T00:00:00",
+  "CreatedAt": {
+    "$date": "2025-10-07T05:07:50.374Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:07:50.374Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e4a0dcda15b44c8526cea0"
+  },
+  "Name": "Daniel Castro",
+  "Address": "Chapinero, Bogotá",
+  "Photo": "https://img.freepik.com/foto-gratis/retrato-hombre-blanco-aislado_53876-40306.jpg?semt=ais_hybrid&w=740&q=80",
+  "Birthday": "1998-11-09T00:00:00",
+  "CreatedAt": {
+    "$date": "2025-10-07T05:10:52.417Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:10:52.417Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e4a150da15b44c8526cea4"
+  },
+  "Name": "Paul Hernández",
+  "Address": "Dosquebradas, Risaralda",
+  "Photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?fm=jpg&q=60&w=3000",
+  "Birthday": "1991-05-17T00:00:00",
+  "CreatedAt": {
+    "$date": "2025-10-07T05:12:48.605Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:12:48.605Z"
+  }
+}]

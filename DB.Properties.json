@@ -1,0 +1,220 @@
+[{
+  "_id": {
+    "$oid": "68e49ae3da15b44c8526ce81"
+  },
+  "Name": "Downtown house",
+  "Address": "Carrera 10 #45-22, Bogotá",
+  "Price": "480000.00",
+  "CodeInternal": "MD-HSE-002",
+  "Year": "2021",
+  "IdOwner": {
+    "$oid": "68e49ae3da15b44c8526ce80"
+  },
+  "Owner": [],
+  "Images": [],
+  "Traces": [],
+  "CreatedAt": {
+    "$date": "2025-10-07T04:45:23.491Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:45:23.491Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49b8cda15b44c8526ce85"
+  },
+  "Name": "Cozy Mountain House",
+  "Address": "Km 8 vía Manizales, Vereda La Linda",
+  "Price": "190000.00",
+  "CodeInternal": "MD-CBN-003",
+  "Year": "2018",
+  "IdOwner": {
+    "$oid": "68e49b8cda15b44c8526ce84"
+  },
+  "Owner": [],
+  "Images": [],
+  "Traces": [],
+  "CreatedAt": {
+    "$date": "2025-10-07T04:48:12.954Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:48:12.954Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49c2bda15b44c8526ce89"
+  },
+  "Name": "Luxury Penthouse",
+  "Address": "Calle 94 #12-34, Bogotá",
+  "Price": "950000.00",
+  "CodeInternal": "MD-PH-004",
+  "Year": "2023",
+  "IdOwner": {
+    "$oid": "68e49c2bda15b44c8526ce88"
+  },
+  "Owner": [],
+  "Images": [],
+  "Traces": [],
+  "CreatedAt": {
+    "$date": "2025-10-07T04:50:51.512Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:50:51.512Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49cb0da15b44c8526ce8d"
+  },
+  "Name": "Country Style House",
+  "Address": "Vereda Santa Helena, Rionegro, Antioquia",
+  "Price": "380000.00",
+  "CodeInternal": "MD-HSE-005",
+  "Year": "2019",
+  "IdOwner": {
+    "$oid": "68e49cb0da15b44c8526ce8c"
+  },
+  "Owner": [],
+  "Images": [],
+  "Traces": [],
+  "CreatedAt": {
+    "$date": "2025-10-07T04:53:04.250Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:53:04.250Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49d70da15b44c8526ce91"
+  },
+  "Name": "Downtown Apartment",
+  "Address": "Calle 12 #4-90, Medellín",
+  "Price": "310000.00",
+  "CodeInternal": "MD-APT-006",
+  "Year": "2020",
+  "IdOwner": {
+    "$oid": "68e49d70da15b44c8526ce90"
+  },
+  "Owner": [],
+  "Images": [],
+  "Traces": [],
+  "CreatedAt": {
+    "$date": "2025-10-07T04:56:16.869Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:56:16.869Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49e55da15b44c8526ce95"
+  },
+  "Name": "Beachfront Villa",
+  "Address": "Calle 5 #20-100, Cartagena",
+  "Price": "1250000.00",
+  "CodeInternal": "MD-VIL-007",
+  "Year": "2022",
+  "IdOwner": {
+    "$oid": "68e49e55da15b44c8526ce94"
+  },
+  "Owner": [],
+  "Images": [],
+  "Traces": [],
+  "CreatedAt": {
+    "$date": "2025-10-07T05:00:05.819Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:00:05.819Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49eb9da15b44c8526ce99"
+  },
+  "Name": "Urban Loft",
+  "Address": "Cra 43 #8-30, Medellín",
+  "Price": "275000.00",
+  "CodeInternal": "MD-LOF-008",
+  "Year": "2021",
+  "IdOwner": {
+    "$oid": "68e49eb9da15b44c8526ce98"
+  },
+  "Owner": [],
+  "Images": [],
+  "Traces": [],
+  "CreatedAt": {
+    "$date": "2025-10-07T05:01:45.025Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:01:45.025Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e4a026da15b44c8526ce9d"
+  },
+  "Name": "Lake View Cottage",
+  "Address": "Vereda El Lago, Guatapé",
+  "Price": "410000.00",
+  "CodeInternal": "MD-CTG-009",
+  "Year": "2020",
+  "IdOwner": {
+    "$oid": "68e4a026da15b44c8526ce9c"
+  },
+  "Owner": [],
+  "Images": [],
+  "Traces": [],
+  "CreatedAt": {
+    "$date": "2025-10-07T05:07:50.374Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:07:50.374Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e4a0dcda15b44c8526cea1"
+  },
+  "Name": "Student Apartment",
+  "Address": "Carrera 7 #41-15, Bogotá",
+  "Price": "180000.00",
+  "CodeInternal": "MD-APT-010",
+  "Year": "2017",
+  "IdOwner": {
+    "$oid": "68e4a0dcda15b44c8526cea0"
+  },
+  "Owner": [],
+  "Images": [],
+  "Traces": [],
+  "CreatedAt": {
+    "$date": "2025-10-07T05:10:52.417Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:10:52.417Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e4a150da15b44c8526cea5"
+  },
+  "Name": "Eco Friendly Home",
+  "Address": "Vereda Las Palmas, Pereira",
+  "Price": "350000.00",
+  "CodeInternal": "MD-ECO-011",
+  "Year": "2023",
+  "IdOwner": {
+    "$oid": "68e4a150da15b44c8526cea4"
+  },
+  "Owner": [],
+  "Images": [],
+  "Traces": [],
+  "CreatedAt": {
+    "$date": "2025-10-07T05:12:48.605Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:12:48.605Z"
+  }
+}]

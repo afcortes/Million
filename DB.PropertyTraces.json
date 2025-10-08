@@ -1,0 +1,180 @@
+[{
+  "_id": {
+    "$oid": "68e49ae3da15b44c8526ce83"
+  },
+  "DateSale": "2023-06-18T12:00:00Z",
+  "Name": "First Sale",
+  "Value": "850000.00",
+  "Tax": "68000.00",
+  "IdProperty": {
+    "$oid": "68e49ae3da15b44c8526ce81"
+  },
+  "CreatedAt": {
+    "$date": "2025-10-07T04:45:23.491Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:45:23.491Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49b8cda15b44c8526ce87"
+  },
+  "DateSale": "2022-11-05T09:00:00Z",
+  "Name": "Mountain Retreat Purchase",
+  "Value": "210000.00",
+  "Tax": "16800.00",
+  "IdProperty": {
+    "$oid": "68e49b8cda15b44c8526ce85"
+  },
+  "CreatedAt": {
+    "$date": "2025-10-07T04:48:12.954Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:48:12.954Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49c2bda15b44c8526ce8b"
+  },
+  "DateSale": "2024-03-22T15:30:00Z",
+  "Name": "Luxury Deal",
+  "Value": "1020000.00",
+  "Tax": "81600.00",
+  "IdProperty": {
+    "$oid": "68e49c2bda15b44c8526ce89"
+  },
+  "CreatedAt": {
+    "$date": "2025-10-07T04:50:51.512Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:50:51.512Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49cb0da15b44c8526ce8f"
+  },
+  "DateSale": "2024-05-12T11:45:00Z",
+  "Name": "Country Purchase",
+  "Value": "400000.00",
+  "Tax": "32000.00",
+  "IdProperty": {
+    "$oid": "68e49cb0da15b44c8526ce8d"
+  },
+  "CreatedAt": {
+    "$date": "2025-10-07T04:53:04.250Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:53:04.250Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49d70da15b44c8526ce93"
+  },
+  "DateSale": "2023-09-01T09:30:00Z",
+  "Name": "Apartment Resale",
+  "Value": "320000.00",
+  "Tax": "25600.00",
+  "IdProperty": {
+    "$oid": "68e49d70da15b44c8526ce91"
+  },
+  "CreatedAt": {
+    "$date": "2025-10-07T04:56:16.869Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T04:56:16.869Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49e55da15b44c8526ce97"
+  },
+  "DateSale": "2024-01-15T16:00:00Z",
+  "Name": "Coastal Investment",
+  "Value": "1280000.00",
+  "Tax": "102400.00",
+  "IdProperty": {
+    "$oid": "68e49e55da15b44c8526ce95"
+  },
+  "CreatedAt": {
+    "$date": "2025-10-07T05:00:05.819Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:00:05.819Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e49eb9da15b44c8526ce9b"
+  },
+  "DateSale": "2023-02-10T14:20:00Z",
+  "Name": "Loft Transaction",
+  "Value": "290000.00",
+  "Tax": "23200.00",
+  "IdProperty": {
+    "$oid": "68e49eb9da15b44c8526ce99"
+  },
+  "CreatedAt": {
+    "$date": "2025-10-07T05:01:45.025Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:01:45.025Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e4a026da15b44c8526ce9f"
+  },
+  "DateSale": "2024-07-02T13:00:00Z",
+  "Name": "Vacation Home Purchase",
+  "Value": "420000.00",
+  "Tax": "33600.00",
+  "IdProperty": {
+    "$oid": "68e4a026da15b44c8526ce9d"
+  },
+  "CreatedAt": {
+    "$date": "2025-10-07T05:07:50.374Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:07:50.374Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e4a0dcda15b44c8526cea3"
+  },
+  "DateSale": "2022-03-30T08:00:00Z",
+  "Name": "Investment Purchase",
+  "Value": "190000.00",
+  "Tax": "15200.00",
+  "IdProperty": {
+    "$oid": "68e4a0dcda15b44c8526cea1"
+  },
+  "CreatedAt": {
+    "$date": "2025-10-07T05:10:52.417Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:10:52.417Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e4a150da15b44c8526cea7"
+  },
+  "DateSale": "2025-02-25T10:15:00Z",
+  "Name": "Sustainable Purchase",
+  "Value": "360000.00",
+  "Tax": "28800.00",
+  "IdProperty": {
+    "$oid": "68e4a150da15b44c8526cea5"
+  },
+  "CreatedAt": {
+    "$date": "2025-10-07T05:12:48.605Z"
+  },
+  "UpdatedAt": {
+    "$date": "2025-10-07T05:12:48.605Z"
+  }
+}]

@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+body {
+/* Carrusel slick custom arrows */
+  .slick-arrow {
+    width: 48px;
+    height: 48px;
+    z-index: 10;
+    background: transparent;
+    border-radius: 50%;
+    transition: background 0.2s;
+  }
+  .slick-arrow:hover {
+    background: rgba(0,0,0,0.08);
+  }
+  .slick-arrow:before {
+    font-size: 48px;
+    color: #fff;
+  }
+  .slick-next {
+    right: 32px;
+  }
+  .slick-prev {
+    left: 32px;
+  }
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cinzel', serif;
+  }
+}
